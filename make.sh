@@ -30,10 +30,8 @@ if [ -d "${targetDir}${projectName}" ]; then
 fi
 
 mkdir "../$projectName"
-
 extensions=("go" "php")
 input=$2
-
 isValid=false
 
 for ext in "${extensions[@]}"; do
