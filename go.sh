@@ -10,7 +10,5 @@ mkdir -p  "$mainGoPath" "$internal" "${internal}/handler/" "${internal}/service/
 mainGoFile="${mainGoPath}/main.${input}"
 echo "package main" >${mainGoFile}
 mkdir -p "${projectRoot}/pkg" "${projectRoot}/config"
-touch "${projectRoot}/go.mod"
-touch "${projectRoot}/go.sum"
-touch "${projectRoot}/.gitignore"
+touch "${projectRoot}/go.mod"　"${projectRoot}/go.sum"　"${projectRoot}/.gitignore"
 
